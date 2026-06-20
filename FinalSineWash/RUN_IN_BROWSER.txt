@@ -1,0 +1,63 @@
+================================================================
+  SHINE CAR WASH - HOW TO RUN IN YOUR BROWSER (LOCAL)
+================================================================
+
+Open PowerShell and run these 3 commands:
+
+   cd "c:\Users\user\Desktop\FinalSineWash"
+   npm install
+   npx expo start --web
+
+Then open in browser:
+   http://localhost:8081
+
+The app will auto-open in your default browser.
+
+================================================================
+  ASSETS ALREADY CREATED
+================================================================
+
+The favicon.png, icon.png, splash.png, and adaptive-icon.png
+files are already in the /assets folder, so the favicon error
+is fixed. Just run the 3 commands above.
+
+If you ever delete /assets, regenerate with:
+   powershell -ExecutionPolicy Bypass -File make_assets.ps1
+
+================================================================
+  IF YOU HIT OTHER ERRORS
+================================================================
+
+# If npm install fails with peer-dep warnings:
+   npm install --legacy-peer-deps
+
+# If browser shows blank page or "Metro" error:
+   npx expo install react-native-web @expo/metro-runtime
+   npx expo start --web --clear
+
+# If port 8081 is busy:
+   npx expo start --web --port 8082
+
+# If Expo complains about SDK version, just press 'Y' to use
+  the installed version when prompted.
+
+================================================================
+  OTHER WAYS TO RUN
+================================================================
+
+- npx expo start            -> Opens DevTools (press w for web,
+                                a for Android, i for iOS)
+- npx expo start --tunnel   -> Run on your phone via Expo Go app
+- npx expo start --android  -> Android emulator/device
+- npx expo start --ios      -> iOS simulator (Mac only)
+
+================================================================
+  STATUS
+================================================================
+
+TypeScript check: 0 errors
+Assets created:   favicon, icon, splash, adaptive-icon, logo
+Screens:          11 fully implemented
+Components:       7 reusable UI components
+
+Ready to launch! 🚗✨

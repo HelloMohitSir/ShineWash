@@ -1,0 +1,17 @@
+{
+  "vscode-edge-devtools.url": "http://localhost:8081",
+  "liveServer.settings.port": 8081,
+  "emmet.showSuggestionsAsSnippets": true,
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "javascript.preferences.importModuleSpecifier": "non-relative",
+  "[typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "files.associations": {
+    "*.css": "css",
+    "*.js": "javascript"
+  }
+}

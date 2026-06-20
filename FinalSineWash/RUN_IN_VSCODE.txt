@@ -1,0 +1,56 @@
+================================================================
+  HOW TO RUN SHINE CAR WASH APP INSIDE VS CODE
+================================================================
+
+METHOD 1 — Use VS Code's built-in Simple Browser (FASTEST)
+-----------------------------------------------------------
+1. Open this project in VS Code (already open)
+2. Press Ctrl+Shift+P
+3. Type: Simple Browser: Show
+4. Press Enter
+5. Type URL: http://localhost:8081
+6. Press Enter
+
+The app will appear in a panel inside VS Code, like a simulator!
+
+METHOD 2 — Use the Tasks system
+-----------------------------------------------------------
+1. Press Ctrl+Shift+P
+2. Type: Tasks: Run Task
+3. Press Enter
+4. Select "Start Expo Web (Shine Car Wash)"
+5. Press Enter
+
+This will start the Expo server. Then use Method 1 to view.
+
+METHOD 3 — Use the terminal in VS Code
+-----------------------------------------------------------
+1. Open VS Code's terminal: Ctrl+` (backtick)
+2. Type: npm run web
+3. Press Enter
+4. Open Simple Browser (Ctrl+Shift+P → Simple Browser: Show)
+5. Type: http://localhost:8081
+6. Press Enter
+
+================================================================
+  PHONE-LIKE PREVIEW TIPS
+================================================================
+
+To make the VS Code Simple Browser look more like a phone:
+
+1. Resize the Simple Browser panel to ~400px wide
+2. Or press F12 (DevTools) in the browser and:
+   - Click the device toolbar icon (Ctrl+Shift+M)
+   - Select "iPhone 14 Pro" or "Pixel 7"
+   - Now it looks like a real phone!
+
+================================================================
+  QUICK COMMANDS
+================================================================
+
+npm run web           -> Start app on web (http://localhost:8081)
+npm run web:clear     -> Start with cleared cache
+npm run type-check    -> Check TypeScript for errors
+npm run make-assets   -> Regenerate PNG assets if needed
+
+================================================================

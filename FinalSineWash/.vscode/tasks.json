@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Expo Web (Shine Car Wash)",
+      "type": "shell",
+      "command": "npx",
+      "args": ["expo", "start", "--web", "--port", "8081"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "Start Expo Web (Clear Cache)",
+      "type": "shell",
+      "command": "npx",
+      "args": ["expo", "start", "--web", "--port", "8081", "--clear"],
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    {
+      "label": "Regenerate PNG Assets",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy", "Bypass", "-File", "make_assets.ps1"],
+      "problemMatcher": []
+    },
+    {
+      "label": "TypeScript Check",
+      "type": "shell",
+      "command": "npx",
+      "args": ["tsc", "--noEmit"],
+      "problemMatcher": ["$tsc"]
+    }
+  ]
+}
